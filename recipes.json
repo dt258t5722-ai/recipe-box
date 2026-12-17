@@ -3315,6 +3315,89 @@
       ],
       "notes_heading": "Notes",
       "attribution": "Sip and Feast on YouTube"
+    },
+    {
+      "slug": "best-hot-chocolate",
+      "category": "Desserts",
+      "title": "The Best Hot Chocolate Ever",
+      "intro": "Joshua Weissman's favourite hot chocolate, and the one he calls the best he has ever made. A whole pound of finely chopped dark chocolate is melted into warm milk and cream for a thick, glossy, deeply chocolatey drink, finished with a generous dollop of whipped cream.",
+      "details": [
+        "Joshua Weissman on YouTube",
+        "Serves 4",
+        "Medium saucepan",
+        "On the stovetop, about 10 to 15 minutes"
+      ],
+      "image": "best-hot-chocolate.jpg",
+      "image_alt": "Two mugs of rich dark hot chocolate topped with whipped cream and dark chocolate pieces",
+      "ingredients": [
+        {
+          "label": "Hot chocolate",
+          "items": [
+            "1 lb (454 g) 60–70% dark chocolate, finely chopped",
+            "3½ cups (840 ml) whole milk",
+            "¼ cup (60 ml) heavy whipping cream",
+            "¼ cup (50 g) granulated sugar",
+            "½ teaspoon (about 2 g) fine sea salt",
+            "1 teaspoon (5 g) vanilla bean paste, or vanilla extract (optional)"
+          ]
+        },
+        {
+          "label": "To serve",
+          "items": [
+            "Whipped cream, for topping"
+          ]
+        }
+      ],
+      "method": [
+        {
+          "label": "Chop the chocolate",
+          "items": [
+            "Chop the dark chocolate (1 lb / 454 g) very thinly. It doesn't need to be paper-thin, but chop it fine enough that it starts to crumble a little, then give it one more pass the other way. This helps it melt evenly."
+          ]
+        },
+        {
+          "label": "Warm the milk",
+          "items": [
+            "In a medium saucepan, combine the whole milk (3½ cups / 840 ml), heavy whipping cream (¼ cup / 60 ml), sugar (¼ cup / 50 g), fine sea salt (½ teaspoon) and vanilla bean paste (1 teaspoon).",
+            "Heat over medium heat, whisking to dissolve the sugar, until the mixture is steaming and very hot but not boiling. Take the pan off the heat."
+          ]
+        },
+        {
+          "label": "Melt in the chocolate",
+          "items": [
+            "Add all of the chopped chocolate (1 lb / 454 g), give the pan a little shake to spread it evenly, and let it sit for 1 to 2 minutes.",
+            "Whisk gently until the chocolate is fully melted and smooth. At first it may seem as though it isn't coming together, but keep whisking. If it hasn't fully melted, return the pan to low heat, whisking often, until everything is melted and hot throughout and the mixture is thick and glossy. Don't let it boil, or it will split."
+          ]
+        },
+        {
+          "label": "Finish and serve",
+          "items": [
+            "For an extra-smooth texture, blend briefly with an immersion blender or pass the hot chocolate through a very fine mesh strainer.",
+            "Pour into mugs and top each one with a generous dollop of whipped cream."
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "Which recipe",
+          "text": "This is the final recipe in the video, starting at 5:50, which Joshua calls his favourite and the ultimate hot chocolate. The earlier recipes in the video (homemade whipped cream, homemade mini marshmallows and an easy cocoa-powder mix) are not included here."
+        },
+        {
+          "label": "The chocolate",
+          "text": "Use a good 60–70% dark chocolate; the recipe is all about the chocolate. Some chocolates melt smoother than others, which is why he suggests the immersion blender or strainer."
+        },
+        {
+          "label": "Resting time",
+          "text": "The written recipe says to let the chocolate sit for 1 to 2 minutes before whisking; in the video he says about 2 minutes."
+        },
+        {
+          "label": "Toppings and timing",
+          "text": "The whipped cream is listed for topping without an amount. The video's homemade whipped cream uses 2 cups of cold heavy cream, 3 tablespoons of sugar and 2 teaspoons of vanilla bean paste, beaten to soft peaks; store-bought whipped cream works too. The recipe doesn't give its own prep or cook time, so the time above is an estimate."
+        }
+      ],
+      "notes_heading": "Notes",
+      "attribution": "Joshua Weissman on YouTube",
+      "source_url": "https://youtu.be/kzBOTkQRp0A"
     }
   ]
 }
