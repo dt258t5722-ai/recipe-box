@@ -3218,6 +3218,88 @@
       "attribution": "Cookbook, page 202"
     },
     {
+      "slug": "french-lemon-cake",
+      "category": "Cakes",
+      "title": "French Lemon Cake",
+      "intro": "A soft, moist lemon loaf made with whole lemons, boiled skin and all, then blended into a bright paste with almond flour, eggs and honey. A brush of warm honey on top gives it the glossy finish of a Paris bakery cake.",
+      "details": [
+        "@lucien.chef on Instagram",
+        "One loaf pan",
+        "350°F",
+        "55 minutes baking, plus 1 hour boiling the lemons"
+      ],
+      "image": "french-lemon-cake.jpg",
+      "image_alt": "Golden French lemon loaf cake with a glossy honey glaze and a crack down the top, two slices cut to show the moist pale-yellow almond crumb, with fresh lemons alongside",
+      "ingredients": [
+        {
+          "label": "Cake",
+          "items": [
+            "2 whole lemons",
+            "4 eggs",
+            "2 cups almond flour",
+            "¾ cup honey",
+            "1 teaspoon vanilla",
+            "1 teaspoon baking powder"
+          ]
+        },
+        {
+          "label": "Topping",
+          "items": [
+            "Warm honey, for brushing on top (amount not given)"
+          ]
+        }
+      ],
+      "method": [
+        {
+          "label": "Boil the lemons",
+          "items": [
+            "Bring a pot of water to a boil, add the whole lemons (2), and boil them for 1 hour, skin and all."
+          ]
+        },
+        {
+          "label": "Make the lemon paste",
+          "items": [
+            "Lift the lemons out and let them cool briefly if needed so you can handle them safely. Cut them open on a cutting board and pick out all of the seeds.",
+            "Put the seeded lemon halves, peels included, into a blender and blend until they become a thick, smooth yellow paste."
+          ]
+        },
+        {
+          "label": "Mix and bake",
+          "items": [
+            "Preheat the oven to 350°F and line a loaf pan with parchment paper.",
+            "Transfer the lemon paste to a mixing bowl. Add the eggs (4), almond flour (2 cups), honey (¾ cup), vanilla (1 teaspoon) and baking powder (1 teaspoon), and mix thoroughly with a spoon.",
+            "Pour the batter into the lined loaf pan and bake at 350°F for 55 minutes."
+          ]
+        },
+        {
+          "label": "Glaze",
+          "items": [
+            "While the cake is still warm, brush warm honey over the top with a pastry brush."
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "Why boil the lemons",
+          "text": "The creator explains that boiling the whole lemons for an hour takes the bitterness out of the peel, so the cake tastes bright and lemony without any bitterness."
+        },
+        {
+          "label": "Loaf pan size",
+          "text": "The video doesn't state the pan size. It looks like a standard 8 × 4-inch or 9 × 5-inch loaf pan, but that's my guess, not the video's."
+        },
+        {
+          "label": "Honey glaze and oven temperature",
+          "text": "No amount is given for the warm honey brushed on top, just enough to glaze the loaf. The video says \"350 degrees\", which I've taken as 350°F."
+        },
+        {
+          "label": "Servings and timing",
+          "text": "The video gives only the active cooking times, 1 hour to boil the lemons and 55 minutes to bake, and doesn't say how many the loaf serves. With almond flour and honey and no wheat, butter or white sugar, it's naturally gluten-free, dairy-free and free of refined sugar."
+        }
+      ],
+      "notes_heading": "Notes",
+      "attribution": "@lucien.chef on Instagram"
+    },
+    {
       "slug": "greek-lemon-chicken",
       "category": "Supper",
       "title": "Greek Lemon Chicken and Potatoes",
