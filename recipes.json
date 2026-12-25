@@ -3304,6 +3304,89 @@
       "attribution": "@lucien.chef on Instagram"
     },
     {
+      "slug": "moroccan-orange-cake",
+      "category": "Cakes",
+      "title": "Moroccan Orange Cake (Meskouta)",
+      "intro": "A moist, sweet Moroccan tea cake made with fresh orange juice and zest, and good enough to serve with no icing at all. Meskouta is a simple sponge-style cake, and this orange version is lovely for tea time, dessert, or even breakfast.",
+      "details": [
+        "Christine Benlafquih, Taste of Maroc",
+        "Serves 12",
+        "Bundt or tube pan",
+        "350°F (180°C)",
+        "About 40 minutes baking, plus 15 minutes prep"
+      ],
+      "image": "moroccan-orange-cake.jpg",
+      "image_alt": "Golden Moroccan orange Bundt cake lightly dusted with powdered sugar on a ceramic cake stand, one slice cut and set on a small plate to show the tender golden crumb, with fresh orange halves and curls of zest nearby",
+      "ingredients": [
+        {
+          "label": "Cake",
+          "items": [
+            "½ cup freshly squeezed orange juice (from 1 or 2 oranges)",
+            "2 teaspoons orange zest",
+            "4 large eggs",
+            "1½ cups granulated sugar",
+            "½ cup vegetable oil",
+            "2 cups flour",
+            "3 teaspoons baking powder (see notes)",
+            "½ teaspoon salt",
+            "1 teaspoon vanilla"
+          ]
+        }
+      ],
+      "method": [
+        {
+          "label": "Prepare",
+          "items": [
+            "Preheat the oven to 350°F (180°C).",
+            "Grease and flour a Bundt or tube cake pan.",
+            "Wash the oranges, zest them (2 teaspoons), and then juice them (½ cup)."
+          ]
+        },
+        {
+          "label": "Make the batter",
+          "items": [
+            "Using an electric mixer or a whisk, beat the eggs (4 large) and granulated sugar (1½ cups) in a large bowl until pale and thick.",
+            "Add the vegetable oil (½ cup) gradually and beat until well combined.",
+            "In a separate medium bowl, combine the flour (2 cups), baking powder (3 teaspoons) and salt (½ teaspoon). Add the dry ingredients to the egg mixture and stir lightly to combine.",
+            "Pour in the orange juice (½ cup) and beat until smooth. Mix in the vanilla (1 teaspoon) and orange zest (2 teaspoons)."
+          ]
+        },
+        {
+          "label": "Bake and cool",
+          "items": [
+            "Pour the batter into the prepared pan.",
+            "Bake at 350°F (180°C) for about 40 minutes, until the sides of the cake pull away from the pan and a toothpick inserted in the centre comes out dry.",
+            "Take the cake out of the oven and let it cool in the pan for 7 to 10 minutes. Carefully turn it out onto a rack to finish cooling."
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "Baking powder",
+          "text": "The traditional Moroccan recipe calls for 2 sachets of baking powder, 7 g each, which is about 4 teaspoons. Christine reduced it to 3 teaspoons after seeing comments that the larger amount might taste bitter or make the cake rise too fast and then sink. She tested both amounts, both cakes came out well, and she lists the smaller amount."
+        },
+        {
+          "label": "Pan",
+          "text": "A round tube or Bundt pan is the usual choice for meskouta, but a loaf pan works too. Adjust the baking time to the size and shape of your pan. The source doesn't give a pan size."
+        },
+        {
+          "label": "Serving",
+          "text": "The cake is delicious on its own. For something extra, dust it with confectioner's sugar, top it with orange jam and coconut sprinkles, or use strawberry jam. Chopped almonds or a little orange zest also make a nice finish. A simple icing is another option."
+        },
+        {
+          "label": "Traditional measures",
+          "text": "Moroccan cooks traditionally measure with tea glasses and bowls. For fun, especially when baking with children: 1 tea glass of freshly squeezed orange juice, the zest of 1 or 2 oranges, 4 large eggs, 1 level soup bowl of sugar, 1 tea glass of vegetable oil, 1 heaping soup bowl of flour, 2 sachets of baking powder (about 4 teaspoons, or use 3 teaspoons), a pinch of salt, and 1 sachet of vanilla sugar (about 1 teaspoon of liquid vanilla). An average Moroccan tea glass holds about 6 to 8 ounces, or ⅓ to ½ cup, and a soup bowl holds about 1½ cups."
+        },
+        {
+          "label": "Texture and storage",
+          "text": "Some Moroccan cooks beat the egg whites separately and fold them in for a lighter cake, but the source says that step isn't needed. Covered or wrapped, the cake keeps for a few days at room temperature or for several months in the freezer. One or two oranges should give the ½ cup of juice and the zest."
+        }
+      ],
+      "notes_heading": "Notes",
+      "attribution": "Christine Benlafquih, Taste of Maroc",
+      "source_url": "https://tasteofmaroc.com/moroccan-orange-cake-recipe/"
+    },
+    {
       "slug": "greek-lemon-chicken",
       "category": "Supper",
       "title": "Greek Lemon Chicken and Potatoes",
