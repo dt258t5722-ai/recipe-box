@@ -3154,6 +3154,111 @@
       "attribution": "YouTube cooking video"
     },
     {
+      "slug": "classic-tomato-soup",
+      "category": "Soups",
+      "title": "Classic Tomato Soup",
+      "intro": "A big pot of homemade tomato soup, made with good canned tomatoes and a few pantry staples, so it is easy to make even when fresh tomatoes are not at their best. There is no cream: a little flour thickens the soup, and butter stirred in at the end makes it rich and silky. A touch of sugar balances the acidity of the tomatoes. It freezes beautifully, and it is hard to beat with a grilled cheese sandwich on the side.",
+      "details": [
+        "Jennifer Segal, Once Upon a Chef",
+        "Serves 10",
+        "15 minutes prep",
+        "45 minutes cook",
+        "About 1 hour total"
+      ],
+      "image": "classic-tomato-soup.jpg",
+      "image_alt": "Bowl of velvety classic tomato soup topped with croutons, chopped basil and grated Parmesan, with a grilled cheese sandwich beside it",
+      "ingredients": [
+        {
+          "label": "For the soup",
+          "items": [
+            "4 tablespoons extra-virgin olive oil",
+            "5 tablespoons unsalted butter, divided",
+            "3 medium yellow onions, chopped (about 3½ cups)",
+            "3 large cloves garlic, minced",
+            "¼ cup all-purpose flour",
+            "6 cups chicken broth",
+            "2 (28-oz) cans whole peeled tomatoes",
+            "2 tablespoons sugar",
+            "½ teaspoon dried thyme",
+            "Salt",
+            "Freshly ground black pepper"
+          ]
+        },
+        {
+          "label": "For serving (optional)",
+          "items": [
+            "Fresh chopped basil",
+            "Croutons",
+            "Freshly grated Parmigiano-Reggiano"
+          ]
+        }
+      ],
+      "method": [
+        {
+          "label": "Soften the onions and garlic",
+          "items": [
+            "In a large nonreactive pot (see notes), heat the olive oil (4 tablespoons) and 2 tablespoons of the butter over medium-low heat.",
+            "When the butter is melted, add the onions (3 medium, chopped) and cook over medium heat, stirring occasionally, until soft and translucent. Do not brown; reduce the heat if necessary.",
+            "Add the garlic (3 large cloves, minced) and cook for a few minutes more, stirring to be sure the garlic does not burn.",
+            "Add the flour (¼ cup) and continue cooking and stirring for 1 to 2 minutes more."
+          ]
+        },
+        {
+          "label": "Simmer",
+          "items": [
+            "Add the chicken broth (6 cups), tomatoes (2 (28-oz) cans), sugar (2 tablespoons), thyme (½ teaspoon), salt (1¼ teaspoons) and pepper (½ teaspoon).",
+            "Bring to a simmer over medium-high heat, stirring to make sure the flour is not sticking to the bottom or sides of the pot.",
+            "Reduce the heat to low, cover the pot, and simmer for about 40 minutes."
+          ]
+        },
+        {
+          "label": "Purée and finish",
+          "items": [
+            "Using a hand-held immersion blender, purée the soup until very smooth. Alternatively, let the soup cool slightly and purée it in batches in a blender. Be sure to crack the lid or remove the centre cap so steam can escape.",
+            "Taste and adjust the seasoning with salt and pepper, and stir in the remaining butter (3 tablespoons).",
+            "Ladle the soup into bowls and garnish with fresh basil, croutons and Parmigiano-Reggiano, if desired."
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "The pot",
+          "text": "Use a nonreactive pot, one that will not react with the acid in the tomatoes. Glass, stainless steel or enameled pots are all safe. Nonstick is fine too, as long as the coating has no scratches. An uncoated aluminum, copper or cast-iron pot can give the soup a metallic taste."
+        },
+        {
+          "label": "Salt and pepper",
+          "text": "The ingredient list says only salt and freshly ground black pepper. The method gives the starting amounts: 1¼ teaspoons salt and ½ teaspoon pepper, then more of each to taste after blending."
+        },
+        {
+          "label": "Sugar",
+          "text": "The sugar balances the acidity of the tomatoes. Jennifer Segal notes that if you use Pomi tomatoes, you can leave the sugar out."
+        },
+        {
+          "label": "Simmer time",
+          "text": "The recipe instructions say to simmer for about 40 minutes. The step-by-step write-up higher on the same page says 30 minutes. This entry follows the recipe instructions, about 40 minutes."
+        },
+        {
+          "label": "Texture",
+          "text": "If you prefer more texture, skip the puréeing or blend only part of the soup."
+        },
+        {
+          "label": "Serving",
+          "text": "The basil, croutons and Parmigiano-Reggiano are optional, and the source gives no amounts for them. Grilled cheese is the classic partner. You can also cut the sandwich into bite-size pieces and float them on top, or serve the soup with slices of stromboli."
+        },
+        {
+          "label": "Make ahead and freezing",
+          "text": "Refrigerate the soup in an airtight container for up to 4 days, and reheat it on the stovetop over medium heat, stirring occasionally, until hot. To freeze, let it cool, then freeze in containers for up to 3 months; smaller portions are handy. Thaw overnight in the fridge, then reheat on the stovetop. Keep the garnishes separate until serving."
+        },
+        {
+          "label": "Source",
+          "text": "Adapted by Jennifer Segal from Food & Wine."
+        }
+      ],
+      "notes_heading": "Notes",
+      "attribution": "Jennifer Segal, Once Upon a Chef",
+      "source_url": "https://www.onceuponachef.com/recipes/classic-tomato-soup.html"
+    },
+    {
       "slug": "coffee-cake",
       "category": "Cakes",
       "title": "Coffee Cake",
