@@ -3331,6 +3331,15 @@
             "½ teaspoon salt",
             "1 teaspoon vanilla"
           ]
+        },
+        {
+          "label": "Optional orange juice glaze",
+          "items": [
+            "1 cup (120 g) powdered (icing) sugar, sifted",
+            "2 to 3 tablespoons freshly squeezed orange juice",
+            "½ teaspoon finely grated orange zest, optional",
+            "Pinch of salt, optional"
+          ]
         }
       ],
       "method": [
@@ -3358,6 +3367,13 @@
             "Bake at 350°F (180°C) for about 40 minutes, until the sides of the cake pull away from the pan and a toothpick inserted in the centre comes out dry.",
             "Take the cake out of the oven and let it cool in the pan for 7 to 10 minutes. Carefully turn it out onto a rack to finish cooling."
           ]
+        },
+        {
+          "label": "Optional orange juice glaze",
+          "items": [
+            "Once the cake has cooled completely, whisk the powdered sugar (1 cup / 120 g) with the freshly squeezed orange juice (2 to 3 tablespoons), adding the juice a spoonful at a time until smooth, glossy, and thick enough to drizzle slowly off a spoon.",
+            "Stir in the orange zest (½ teaspoon) and a pinch of salt, if using. Spoon or drizzle the glaze over the cooled cake and let it set for about 15 minutes before slicing."
+          ]
         }
       ],
       "notes": [
@@ -3380,6 +3396,10 @@
         {
           "label": "Texture and storage",
           "text": "Some Moroccan cooks beat the egg whites separately and fold them in for a lighter cake, but the source says that step isn't needed. Covered or wrapped, the cake keeps for a few days at room temperature or for several months in the freezer. One or two oranges should give the ½ cup of juice and the zest."
+        },
+        {
+          "label": "Optional orange juice glaze",
+          "text": "Added as an option and not part of the original Taste of Maroc recipe. Start with 2 tablespoons of orange juice and add more a teaspoon at a time until you reach the thickness you like (a little extra powdered sugar thickens it back up). For an extra Moroccan touch, whisk in ½ teaspoon of orange blossom water."
         }
       ],
       "notes_heading": "Notes",
