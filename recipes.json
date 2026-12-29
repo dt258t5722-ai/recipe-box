@@ -3003,6 +3003,121 @@
       "attribution": "Food Language on YouTube"
     },
     {
+      "slug": "braided-bread",
+      "category": "Breads",
+      "title": "Homemade Braided Bread",
+      "intro": "A rich, gently sweet loaf with a light, fluffy crumb and a beautiful golden crust, thanks to three coats of honey egg wash. It's lovely with a little strawberry or cinnamon butter, and just as good toasted or turned into French toast.",
+      "details": [
+        "Rebecca, Spend With Pennies",
+        "Serves 16",
+        "Stand mixer and baking sheet",
+        "Preheat 375°F, then bake at 325°F",
+        "20 minutes prep, 3 hours 40 minutes rising",
+        "About 5 hours total"
+      ],
+      "image": "braided-bread.jpg",
+      "image_alt": "Golden, glossy four-strand braided bread on parchment over a wooden board, with two slices showing the soft white crumb and butter alongside",
+      "ingredients": [
+        {
+          "label": "Bread",
+          "items": [
+            "½ tablespoon instant yeast (also called rapid rise yeast); see notes for active dry yeast",
+            "4 cups bread flour",
+            "1 teaspoon kosher salt",
+            "½ cup whole milk, heated to 120–130°F",
+            "¾ cup water, heated to 120–130°F",
+            "¼ cup honey",
+            "1 large egg",
+            "2 large egg yolks (save the whites for the egg wash)",
+            "2 tablespoons vegetable oil"
+          ]
+        },
+        {
+          "label": "Egg Wash",
+          "items": [
+            "2 large egg whites (left over from the bread)",
+            "1 teaspoon water",
+            "1 tablespoon honey"
+          ]
+        }
+      ],
+      "method": [
+        {
+          "label": "Make the dough",
+          "items": [
+            "In the bowl of a stand mixer fitted with the dough hook, combine the instant yeast (½ tablespoon), bread flour (4 cups) and kosher salt (1 teaspoon).",
+            "With the mixer on the \"stir\" speed, pour in the warm whole milk (½ cup) and warm water (¾ cup). Add the honey (¼ cup), whole egg (1 large), egg yolks (2 large) and vegetable oil (2 tablespoons).",
+            "Turn the mixer up to medium and knead for 5 to 6 minutes, until the dough comes completely away from the sides of the bowl and no longer feels sticky.",
+            "Round the dough into a ball and put it in a large greased bowl. Cover with a damp dishcloth and leave to rise for 1 hour."
+          ]
+        },
+        {
+          "label": "Reshape and rise again",
+          "items": [
+            "Lift the dough out of the bowl onto a lightly floured surface, keeping the same side facing up. Stretch the edges outward from 4 points, turn the dough over, and work it in a circle against the counter to seal the bottom.",
+            "Return it to the bowl, cover again with the damp dishcloth, and let rise for another hour."
+          ]
+        },
+        {
+          "label": "Braid",
+          "items": [
+            "Take the dough out of the bowl and divide it evenly into as many strands as you want for your braid. The author likes to use 4. Shape each piece into a log, cover the logs with the damp dishcloth, and let them rest for 20 minutes.",
+            "Using your hands, roll each log into a 1½-inch strip, starting at the centre and working outward, and taper the ends.",
+            "Join one end of all the strips together and braid them. Transfer the loaf to a greased baking sheet."
+          ]
+        },
+        {
+          "label": "Egg wash and final rise",
+          "items": [
+            "Mix the egg wash from the reserved egg whites (2 large), water (1 teaspoon) and honey (1 tablespoon), and brush it over the loaf. Let the loaf rise uncovered for 40 minutes.",
+            "Brush on a second coat of egg wash and let rise for another 40 minutes.",
+            "Brush on a final coat of egg wash just before baking."
+          ]
+        },
+        {
+          "label": "Bake",
+          "items": [
+            "Preheat the oven to 375°F. As soon as the bread goes in, turn the oven down to 325°F.",
+            "Bake for 20 minutes, then take the bread out, cover the top with a tent of aluminum foil, and return it to the oven for another 15 to 20 minutes.",
+            "The loaf is done when the top is golden brown and sounds hollow when tapped, with an internal temperature of 190°F. Let it cool completely before slicing."
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "Using active dry yeast",
+          "text": "If you use active dry yeast, first mix it with the milk and water in a measuring cup and leave it for about 10 to 15 minutes to bloom. For this, the liquids should be between 105°F and 115°F; hotter liquid can kill the yeast. The source doesn't give a separate amount for active dry yeast. Instant or rapid rise yeast goes straight in with the flour and salt."
+        },
+        {
+          "label": "Eggs, milk and flour",
+          "text": "Fresh large eggs at room temperature make for quicker, smoother mixing. For an even richer loaf, add 1 extra egg yolk at the stage where the honey and eggs go in; the source doesn't say whether the extra white should go into the egg wash. Whole milk gives the richest flavour. Half-and-half or non-dairy milk also works with a little less flavour, and oat milk is the closest non-dairy match. Bread flour makes the dough more elastic and easier to braid, and gives a lighter loaf."
+        },
+        {
+          "label": "Shaping and braiding",
+          "text": "Don't roll the dough too thin. Keep the logs even and fairly thick, because a thin, long loaf dries out faster. Lay the strands out vertically in front of you. A little water dabbed on the starting ends helps them stick together when you press them, and once the braid is finished, tuck the ends underneath. The source doesn't describe the weaving itself, and it doesn't say whether the 1½-inch measurement refers to the thickness or the width of the strips. It also doesn't specify what or how much to use for greasing the bowl and baking sheet, or how much extra flour to use on the work surface."
+        },
+        {
+          "label": "Egg wash",
+          "text": "The egg wash is part of the recipe, not an optional extra. The shorter overview on the source page describes only applying the egg wash and rising for 40 minutes, then repeating that once. This entry follows the recipe card, which adds a third coat just before baking."
+        },
+        {
+          "label": "Optional additions and toppings",
+          "text": "For a fruity loaf, add 1 cup of raisins or other dried fruit, such as dried cherries or cranberries, when you add the honey and eggs. For warm spice, try nutmeg, cloves, cinnamon, cardamom or pumpkin spice. To make it savoury, add garlic powder or fresh herbs and sprinkle Parmesan over the egg wash before baking. You can also scatter sesame seeds or poppy seeds on top after the final egg wash, before baking. Apart from the dried fruit, the source gives no amounts for these additions or toppings."
+        },
+        {
+          "label": "Baking time",
+          "text": "The source lists a cook time of 1 hour and a total time of 5 hours. The method itself bakes the bread for 20 minutes plus 15 to 20 minutes, or 35 to 40 minutes in all. Go by the method and check the internal temperature. The source doesn't say when to start preheating; having it ready before the final rise ends is my suggestion."
+        },
+        {
+          "label": "Freezing",
+          "text": "You can freeze the dough as soon as it's braided. Allow about 6 to 8 hours for it to thaw and rise before baking. The tips on the same page suggest freezing the unbaked loaf on a baking sheet, wrapping it tightly in plastic wrap, and thawing it overnight before baking."
+        }
+      ],
+      "notes_heading": "Notes",
+      "attribution": "Rebecca, Spend With Pennies",
+      "source_url": "https://www.spendwithpennies.com/braided-bread/"
+    },
+    {
       "slug": "apple-pear-cake",
       "category": "Cakes",
       "title": "Apple & Pear Cake with Lemon Cream",
