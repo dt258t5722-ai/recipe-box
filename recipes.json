@@ -22,6 +22,11 @@
       "subtitle": "Something good beside the main"
     },
     {
+      "name": "Asian Dinners",
+      "id": "asian-dinners",
+      "subtitle": "Straight from the wok"
+    },
+    {
       "name": "Breads",
       "id": "breads",
       "subtitle": "Warm from the oven or pan"
@@ -3807,6 +3812,111 @@
       "notes_heading": "Notes",
       "attribution": "Joshua Weissman on YouTube",
       "source_url": "https://youtu.be/kzBOTkQRp0A"
+    },
+    {
+      "slug": "mee-goreng",
+      "category": "Asian Dinners",
+      "title": "Mee Goreng",
+      "intro": "This recipe was chosen to recreate the Mee Goreng the family loves at Banana Leaf. It is a quick Malaysian and Singaporean mamak-style dish of fresh yellow noodles tossed in a dark, savoury and tangy sauce of soy sauces, tomato ketchup and chili paste, with beef or prawns, tomato, tofu and egg. Finish it with fresh herbs, a squeeze of lime and cucumber on the side.",
+      "details": [
+        "Azlin Bloor, Lin's Food",
+        "Serves 6",
+        "10 minutes prep",
+        "10 minutes cook",
+        "20 minutes total"
+      ],
+      "image": "mee-goreng.jpg",
+      "image_alt": "Malaysian mee goreng on an oval white plate, with glossy fried yellow noodles, shrimp, beef, tofu, tomato, egg, choy sum and bean sprouts, and a lime wedge",
+      "ingredients": [
+        {
+          "label": "Sauce",
+          "items": [
+            "2 tablespoons dark soy sauce",
+            "3 tablespoons light soy sauce",
+            "2 tablespoons tomato ketchup"
+          ]
+        },
+        {
+          "label": "Noodles",
+          "items": [
+            "2 tablespoons vegetable oil",
+            "1 small onion, chopped",
+            "2 cloves garlic, chopped",
+            "200 g minced beef, shredded chicken or prawns",
+            "2 handfuls bean sprouts",
+            "1 tablespoon chili paste, or 2 red chilies, sliced",
+            "2 large eggs, lightly beaten",
+            "500 g fresh yellow noodles",
+            "1 medium tomato, quartered",
+            "1 to 2 handfuls tofu, cubed (optional)",
+            "1 small potato, boiled, then cubed"
+          ]
+        },
+        {
+          "label": "To finish and serve",
+          "items": [
+            "Juice of 1 lime",
+            "A handful of chopped spring onions (scallions)",
+            "A handful of chopped fresh cilantro (coriander leaves)",
+            "Tiny slices of cucumber",
+            "Tomato ketchup, as needed"
+          ]
+        }
+      ],
+      "method": [
+        {
+          "label": "Mix the sauce",
+          "items": [
+            "Mix the dark soy sauce (2 tablespoons), light soy sauce (3 tablespoons) and tomato ketchup (2 tablespoons) for the sauce, and set aside."
+          ]
+        },
+        {
+          "label": "Stir-fry",
+          "items": [
+            "Heat the vegetable oil (2 tablespoons) in a large wok and sauté the onion (1 small, chopped) and garlic (2 cloves, chopped) over medium heat until fragrant, about a minute.",
+            "Add the minced beef, shredded chicken or prawns (200 g) and cook for only a minute if using seafood, or about 5 minutes otherwise.",
+            "Add the bean sprouts (2 handfuls) and chili paste (1 tablespoon), or the sliced red chilies (2), and stir to mix.",
+            "Push everything to one side, add the lightly beaten eggs (2 large) and let them set for about 30 seconds.",
+            "Add everything else except the herbs and lime: the fresh yellow noodles (500 g), quartered tomato (1 medium), tofu (1 to 2 handfuls, cubed, optional), boiled and cubed potato (1 small), and the prepared sauce. Mix thoroughly and cook for a couple of minutes, until the noodles are done."
+          ]
+        },
+        {
+          "label": "Finish and serve",
+          "items": [
+            "Turn off the heat. Add the lime juice (from 1 lime), spring onions (a handful, chopped) and cilantro (a handful, chopped), and stir.",
+            "Serve with the cucumber (tiny slices) topped with a squeeze of tomato ketchup (as needed)."
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "To make it like Banana Leaf's",
+          "text": "This is not Banana Leaf's own recipe; the restaurant's recipe is not available. Banana Leaf describes its spicy Mee Goreng as fried egg noodles with beef, shrimp, tomato, egg, bean sprouts, choy sum and tofu. To come closer, use fresh yellow egg noodles and both beef and shrimp, include the tofu, and add choy sum. My suggestion, not from the source: replace the 200 g of minced beef or prawns with 100 g thinly sliced beef and 100 g peeled shrimp, or use 200 g of each for a fuller plate. Cook the beef first as for the meat, then add the shrimp for the last minute or so, until pink and cooked through. Also my suggestion: add about 150 g choy sum, cut into short lengths, along with the noodles and tomato, and stir-fry until just wilted. The photo shows this adapted version."
+        },
+        {
+          "label": "Spice level",
+          "text": "Banana Leaf marks its Mee Goreng spicy. In this recipe the heat comes from 1 tablespoon of chili paste or 2 sliced red chilies, and it will vary with the paste or chilies you use; the source does not name a specific spice level. Azlin Bloor says any generic store-bought chili paste will do. Her recipe card gives 2 sliced red chilies as the alternative, while the write-up above it says 2 to 3. For a milder plate, my suggestion is to use less chili paste and serve extra chili paste on the side, which Azlin Bloor mentions as a common accompaniment."
+        },
+        {
+          "label": "Where to shop",
+          "text": "Look for fresh yellow noodles (often sold in the refrigerated section as Hokkien or yellow egg noodles), dark and light soy sauce, kecap manis (sweet soy sauce), chili paste and choy sum at an Asian grocer such as T&T Supermarket or another Asian market near Abbotsford. Light soy sauce provides most of the saltiness, while dark soy sauce is mainly for colour; my advice is not to swap one for the other in equal amounts without tasting. Unlike many mee goreng recipes, this one uses dark soy sauce and does not call for kecap manis."
+        },
+        {
+          "label": "Noodles",
+          "text": "The source does not say whether to loosen or preheat the noodles before adding them. My suggestion: gently separate the strands before you start, and follow any directions on the package."
+        },
+        {
+          "label": "Timing and amounts",
+          "text": "The source lists 10 minutes of prep and 10 minutes of cooking but does not say whether those times include boiling the potato; boil it ahead if needed. Several ingredients are measured by the handful, and no amount is given for the cucumber or the ketchup served with it. The source says to add \"everything else apart from the herbs and lime\" without listing each item again; the method here names the remaining ingredients and the prepared sauce."
+        },
+        {
+          "label": "Other fillings",
+          "text": "Azlin Bloor describes this as a flexible dish that works with whatever meat, seafood or vegetables you have, including chicken, beef, pork or a vegetarian version, and suggests about a handful of filling per person as a guide. The more you add, the larger the portions. She notes that a small amount of curry powder is sometimes used, though she usually leaves it out, and gives no amount."
+        }
+      ],
+      "notes_heading": "Notes",
+      "attribution": "Azlin Bloor, Lin's Food",
+      "source_url": "https://www.linsfood.com/mee-goreng-mamak-indian-fried-noodles/"
     }
   ]
 }
